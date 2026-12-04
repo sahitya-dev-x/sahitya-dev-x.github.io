@@ -1,0 +1,586 @@
+{
+ "projects": [
+  {
+   "name": "FinVedix Draw",
+   "status": "COMPLETED",
+   "detailed": true,
+   "summary": "A digital drawing application with a canvas, tools, menus and its own project file format.",
+   "sections": {
+    "intro": "FinVedix Draw is a digital drawing application built around a drawing canvas with tools and menus.",
+    "internals": "Verified capabilities: a drawing canvas, drawing tools and menus, keyboard shortcuts, zoom, object recipes, input validation, versioned project saving and loading, and transparent PNG export. A detailed module-level architecture will be added after review.",
+    "features": [
+     "Digital drawing canvas",
+     "Drawing tools and menus",
+     "Keyboard shortcuts",
+     "Zoom",
+     "Object recipes",
+     "Transparent PNG export",
+     "Versioned project saving and loading in .fxdraw and JSON formats",
+     "Input validation",
+     "Safe project loading that does not use eval or exec"
+    ],
+    "contribution": "Designed and built by Sahitya.",
+    "challenges": "One verified design choice: project files are loaded without eval or exec, so opening a file cannot run code."
+   },
+   "category": "Software / Digital Drawing",
+   "slug": "finvedix-draw",
+   "flow": [
+    "Canvas and tools",
+    "Edit with zoom, shortcuts, object recipes",
+    "Save as versioned .fxdraw or JSON",
+    "Load safely (no eval or exec)",
+    "Export transparent PNG"
+   ],
+   "hi": {
+    "summary": "टूल, मेन्यू और अपने प्रोजेक्ट फ़ाइल फ़ॉर्मैट वाला डिजिटल ड्रॉइंग एप्लिकेशन।",
+    "category": "सॉफ़्टवेयर / डिजिटल ड्रॉइंग",
+    "intro": "FinVedix Draw एक डिजिटल ड्रॉइंग एप्लिकेशन है, जो टूल और मेन्यू वाले ड्रॉइंग कैनवास पर बना है।",
+    "internals": "पुष्ट क्षमताएँ: ड्रॉइंग कैनवास, ड्रॉइंग टूल और मेन्यू, कीबोर्ड शॉर्टकट, ज़ूम, ऑब्जेक्ट रेसिपी, इनपुट वैलिडेशन, वर्शन वाला प्रोजेक्ट सेव और लोड, और पारदर्शी PNG एक्सपोर्ट। समीक्षा के बाद विस्तृत मॉड्यूल-स्तर आर्किटेक्चर जोड़ा जाएगा।",
+    "features": [
+     "डिजिटल ड्रॉइंग कैनवास",
+     "ड्रॉइंग टूल और मेन्यू",
+     "कीबोर्ड शॉर्टकट",
+     "ज़ूम",
+     "ऑब्जेक्ट रेसिपी",
+     "पारदर्शी PNG एक्सपोर्ट",
+     ".fxdraw और JSON फ़ॉर्मैट में वर्शन वाला प्रोजेक्ट सेव और लोड",
+     "इनपुट वैलिडेशन",
+     "eval या exec के बिना सुरक्षित प्रोजेक्ट लोडिंग"
+    ],
+    "contribution": "साहित्य द्वारा डिज़ाइन और निर्मित।",
+    "challenges": "एक पुष्ट डिज़ाइन निर्णय: प्रोजेक्ट फ़ाइलें eval या exec के बिना लोड होती हैं, इसलिए फ़ाइल खोलने से कोड नहीं चल सकता।",
+    "flow": [
+     "कैनवास और टूल",
+     "ज़ूम, शॉर्टकट, ऑब्जेक्ट रेसिपी से संपादन",
+     "वर्शन वाली .fxdraw या JSON में सेव",
+     "सुरक्षित लोड (eval/exec नहीं)",
+     "पारदर्शी PNG एक्सपोर्ट"
+    ]
+   }
+  },
+  {
+   "name": "Telegram Code Scanner",
+   "status": "COMPLETED",
+   "detailed": true,
+   "summary": "A Python automation that reads Telegram Web in a persistent browser session and detects eight-character codes.",
+   "sections": {
+    "intro": "Telegram Code Scanner is a Python automation tool that interacts with Telegram Web and finds eight-character alphanumeric codes.",
+    "internals": "Workflow: a persistent Playwright browser session (synchronous API) opens Telegram Web; the scanner runs at a configurable interval over a configurable time window; regular expressions detect eight-character alphanumeric codes; SQLite is used for storage.",
+    "features": [
+     "Playwright synchronous API",
+     "Persistent browser session",
+     "Regular-expression code extraction",
+     "Eight-character alphanumeric code detection",
+     "Configurable scanning interval",
+     "Time-window-based scanning",
+     "SQLite storage"
+    ],
+    "tech": [
+     "Python",
+     "Playwright",
+     "SQLite",
+     "Regular expressions"
+    ],
+    "contribution": "Designed and built by Sahitya.",
+    "challenges": "This tool works through a normal browser session. It does not bypass platform security or gain unauthorized access."
+   },
+   "category": "Automation / Python",
+   "slug": "telegram-code-scanner",
+   "flow": [
+    "Persistent browser session",
+    "Telegram Web",
+    "Scan in a time window at a set interval",
+    "Regex: 8-character alphanumeric code",
+    "SQLite storage"
+   ],
+   "hi": {
+    "summary": "Python ऑटोमेशन, जो स्थायी ब्राउज़र सेशन में Telegram Web पढ़ता है और आठ अक्षरों के कोड पहचानता है।",
+    "category": "ऑटोमेशन / Python",
+    "intro": "Telegram Code Scanner एक Python ऑटोमेशन टूल है, जो Telegram Web से जुड़कर आठ अक्षरों के अल्फ़ान्यूमेरिक कोड ढूँढता है।",
+    "internals": "कार्यप्रवाह: एक स्थायी Playwright ब्राउज़र सेशन (सिंक्रोनस API) Telegram Web खोलता है; स्कैनर तय अंतराल पर तय समय-विंडो में चलता है; रेगुलर एक्सप्रेशन आठ अक्षरों के अल्फ़ान्यूमेरिक कोड पहचानते हैं; स्टोरेज के लिए SQLite इस्तेमाल होता है।",
+    "features": [
+     "Playwright सिंक्रोनस API",
+     "स्थायी ब्राउज़र सेशन",
+     "रेगुलर एक्सप्रेशन से कोड निकालना",
+     "आठ अक्षरों के अल्फ़ान्यूमेरिक कोड की पहचान",
+     "बदला जा सकने वाला स्कैन अंतराल",
+     "समय-विंडो आधारित स्कैनिंग",
+     "SQLite स्टोरेज"
+    ],
+    "tech": [
+     "Python",
+     "Playwright",
+     "SQLite",
+     "रेगुलर एक्सप्रेशन"
+    ],
+    "contribution": "साहित्य द्वारा डिज़ाइन और निर्मित।",
+    "challenges": "यह टूल सामान्य ब्राउज़र सेशन से काम करता है। यह प्लेटफ़ॉर्म की सुरक्षा नहीं तोड़ता और अनधिकृत पहुँच नहीं लेता।",
+    "flow": [
+     "स्थायी ब्राउज़र सेशन",
+     "Telegram Web",
+     "तय अंतराल पर समय-विंडो में स्कैन",
+     "Regex: 8 अक्षरों का अल्फ़ान्यूमेरिक कोड",
+     "SQLite स्टोरेज"
+    ]
+   }
+  },
+  {
+   "name": "FinVedix AI Analyzer",
+   "status": "COMPLETED",
+   "detailed": true,
+   "summary": "An AI-oriented financial analysis project that aims to make financial information easier to interpret.",
+   "category": "Artificial Intelligence / Financial Technology",
+   "slug": "finvedix-ai-analyzer",
+   "sections": {
+    "intro": [
+     "FinVedix AI Analyzer is a financial technology project focused on bringing intelligent analysis into the financial information and decision-making process.",
+     "The project represents an effort to make financial information easier to understand through an AI-oriented analytical experience."
+    ],
+    "purpose": "The goal is to explore how artificial intelligence can help users interpret financial information, organize insights and make more informed decisions.",
+    "focus": [
+     "AI-assisted financial analysis",
+     "Financial information interpretation",
+     "Structured analytical insights",
+     "Technology-driven financial decision support",
+     "Simplifying complex financial information"
+    ],
+    "future": [
+     "Richer analytical visualizations",
+     "Expanded financial data support",
+     "More advanced insight-generation capabilities"
+    ],
+    "techdoc": "Specific AI models, data sources, APIs and analytical functions are listed only after they have been verified in the source code. No model, data source or API is claimed on this page."
+   },
+   "hi": {
+    "summary": "AI-केंद्रित वित्तीय विश्लेषण प्रोजेक्ट, जिसका लक्ष्य वित्तीय जानकारी को समझना आसान बनाना है।",
+    "category": "आर्टिफ़िशियल इंटेलिजेंस / फ़ाइनेंशियल टेक्नोलॉजी",
+    "intro": [
+     "FinVedix AI Analyzer एक फ़ाइनेंशियल टेक्नोलॉजी प्रोजेक्ट है, जो वित्तीय जानकारी और निर्णय-प्रक्रिया में बुद्धिमान विश्लेषण लाने पर केंद्रित है।",
+     "यह प्रोजेक्ट AI-केंद्रित विश्लेषण अनुभव के ज़रिए वित्तीय जानकारी को समझने में आसान बनाने का प्रयास है।"
+    ],
+    "purpose": "यह लक्ष्य AI से यह समझने में मदद मिले कि उपयोगकर्ता वित्तीय जानकारी कैसे समझें, अंतर्दृष्टियों को व्यवस्थित करें और अधिक सूचित निर्णय लें।",
+    "focus": [
+     "AI-सहायता वाला वित्तीय विश्लेषण",
+     "वित्तीय जानकारी की व्याख्या",
+     "संरचित विश्लेषणात्मक अंतर्दृष्टियाँ",
+     "टेक्नोलॉजी-आधारित वित्तीय निर्णय सहायता",
+     "जटिल वित्तीय जानकारी को सरल बनाना"
+    ],
+    "future": [
+     "समृद्ध विश्लेषणात्मक विज़ुअलाइज़ेशन",
+     "विस्तृत वित्तीय डेटा समर्थन",
+     "अधिक उन्नत अंतर्दृष्टि-निर्माण क्षमताएँ"
+    ],
+    "techdoc": "विशिष्ट AI मॉडल, डेटा स्रोत, API और विश्लेषणात्मक फ़ंक्शन तभी सूचीबद्ध होते हैं जब वे सोर्स कोड में सत्यापित हो चुके हों। इस पेज पर कोई मॉडल, डेटा स्रोत या API दावा नहीं किया गया है।"
+   }
+  },
+  {
+   "name": "SAHITYA Video Automation",
+   "status": "COMPLETED",
+   "detailed": true,
+   "summary": "A software automation project that simplifies and organizes video-related workflows.",
+   "category": "Automation / Video Technology",
+   "slug": "sahitya-video-automation",
+   "sections": {
+    "intro": [
+     "SAHITYA Video Automation is a project focused on using software automation to simplify video-related workflows.",
+     "It represents an effort to reduce repetitive manual work and make digital video production processes more organized and efficient."
+    ],
+    "purpose": "The project's central purpose is to explore automation in video workflows, helping make repetitive tasks easier to manage.",
+    "focus": [
+     "Video workflow automation",
+     "Reducing repetitive manual operations",
+     "Improving workflow organization",
+     "Making digital content processes more efficient",
+     "Exploring automation-driven content workflows"
+    ],
+    "future": [
+     "Expanded workflow controls",
+     "Configurable automation steps",
+     "Better integration between different stages of video production"
+    ],
+    "techdoc": "Automatic editing, AI voice generation, subtitles, rendering, publishing and scheduling are not claimed unless they are verified in the project files. The specific scripts and tools will be documented after source-code review."
+   },
+   "hi": {
+    "summary": "वीडियो-संबंधित कार्यप्रवाहों को सरल और व्यवस्थित करने वाला सॉफ़्टवेयर ऑटोमेशन प्रोजेक्ट।",
+    "category": "ऑटोमेशन / वीडियो टेक्नोलॉजी",
+    "intro": [
+     "SAHITYA Video Automation वीडियो-संबंधित कार्यप्रवाहों को सरल बनाने के लिए सॉफ़्टवेयर ऑटोमेशन के उपयोग पर केंद्रित प्रोजेक्ट है।",
+     "यह बार-बार होने वाले दोहराव वाले मैनुअल काम को कम करने और डिजिटल वीडियो प्रोडक्शन प्रक्रियाओं को अधिक व्यवस्थित व कुशल बनाने का प्रयास है।"
+    ],
+    "purpose": "इस प्रोजेक्ट का केंद्रीय उद्देश्य वीडियो कार्यप्रवाहों में ऑटोमेशन को खोजना है, ताकि दोहराव वाले काम आसानी से संभाले जा सकें।",
+    "focus": [
+     "वीडियो कार्यप्रवाह ऑटोमेशन",
+     "दोहराव वाले मैनुअल संचालन को कम करना",
+     "कार्यप्रवाह-व्यवस्था में सुधार",
+     "डिजिटल कंटेंट प्रक्रियाओं को अधिक कुशल बनाना",
+     "ऑटोमेशन-संचालित कंटेंट कार्यप्रवाहों की खोज"
+    ],
+    "future": [
+     "विस्तृत कार्यप्रवाह नियंत्रण",
+     "कॉन्फ़िगर किए जा सकने वाले ऑटोमेशन चरण",
+     "वीडियो प्रोडक्शन के विभिन्न चरणों के बीच बेहतर एकीकरण"
+    ],
+    "techdoc": "स्वचालित एडिटिंग, AI वॉइस जनरेशन, सबटाइटल, रेंडरिंग, पब्लिशिंग और शेड्यूलिंग तभी दावा की जाती हैं जब वे प्रोजेक्ट फ़ाइलों में सत्यापित हों। विशिष्ट स्क्रिप्ट और टूल सोर्स कोड समीक्षा के बाद दर्ज किए जाएँगे।"
+   }
+  },
+  {
+   "name": "Stock Scanner",
+   "status": "COMPLETED",
+   "detailed": true,
+   "summary": "A stock-market scanning project built around organizing and reviewing market information.",
+   "category": "Financial Technology / Stock Market Tools",
+   "slug": "stock-scanner",
+   "sections": {
+    "intro": [
+     "Stock Scanner is a stock-market-related software project designed around the concept of organizing and scanning market information.",
+     "The project focuses on making stock-related information easier to examine through a software-based scanning workflow."
+    ],
+    "purpose": "The objective is to explore how software tools can assist with reviewing market information and identifying stocks that match configured scanning conditions.",
+    "focus": [
+     "Stock-market information scanning",
+     "Organizing stock-related data",
+     "Configurable scanning conditions, where implemented",
+     "Improving the process of reviewing market information",
+     "Supporting a structured market-monitoring workflow"
+    ],
+    "future": [
+     "More configurable scanning rules",
+     "Improved result presentation",
+     "Historical analysis",
+     "Additional market-data support"
+    ],
+    "disclaimer": "A scanner is an analytical tool, not a guarantee of profitable trades or a prediction of future prices. No profit claims or trading-performance statistics are published without verified evidence.",
+    "techdoc": "Exchanges, data sources, indicators, scanning rules and update intervals are listed only after the source code has been examined. Nothing on this page describes an implemented scanning rule."
+   },
+   "hi": {
+    "summary": "स्टॉक-मार्केट जानकारी को व्यवस्थित करने और स्कैन करने के लिए सॉफ़्टवेयर प्रोजेक्ट। निवेश सलाह नहीं।",
+    "category": "फ़ाइनेंशियल टेक्नोलॉजी / स्टॉक मार्केट टूल्स",
+    "intro": [
+     "Stock Scanner एक स्टॉक-मार्केट से जुड़ा सॉफ़्टवेयर प्रोजेक्ट है, जो बाज़ार जानकारी को व्यवस्थित करने और स्कैन करने के विचार पर आधारित है।",
+     "यह प्रोजेक्ट सॉफ़्टवेयर-आधारित स्कैनिंग कार्यप्रवाह के ज़रिए स्टॉक-संबंधित जानकारी की जाँच आसान बनाने पर केंद्रित है।"
+    ],
+    "purpose": "उद्देश्य यह खोजना है कि सॉफ़्टवेयर टूल बाज़ार जानकारी की समीक्षा और तय स्कैनिंग शर्तों से मेल खाने वाले स्टॉक पहचानने में कैसे सहायता कर सकते हैं।",
+    "focus": [
+     "स्टॉक-मार्केट जानकारी की स्कैनिंग",
+     "स्टॉक-संबंधित डेटा को व्यवस्थित करना",
+     "जहाँ लागू हो वहाँ कॉन्फ़िगर किए जा सकने वाले स्कैनिंग शर्तें",
+     "बाज़ार जानकारी की समीक्षा की प्रक्रिया में सुधार",
+     "संरचित बाज़ार-निगरानी कार्यप्रवाह में सहायता"
+    ],
+    "future": [
+     "अधिक कॉन्फ़िगर किए जा सकने वाले स्कैनिंग नियम",
+     "बेहतर परिणाम-प्रस्तुति",
+     "ऐतिहासिक विश्लेषण",
+     "अतिरिक्त मार्केट-डेटा समर्थन"
+    ],
+    "disclaimer": "स्कैनर एक विश्लेषणात्मक टूल है, मुनाफ़े की गारंटी या भविष्य की कीमतों का पूर्वानुमान नहीं। बिना सत्यापित प्रमाण के कोई लाभ-दावा या ट्रेडिंग-प्रदर्शन आँकड़े प्रकाशित नहीं किए जाते।",
+    "techdoc": "एक्सचेंज, डेटा स्रोत, संकेतक, स्कैनिंग नियम और अपडेट अंतराल तभी सूचीबद्ध होते हैं जब सोर्स कोड की जाँच हो चुकी हो। इस पेज पर कोई लागू स्कैनिंग नियम नहीं बताया गया है।"
+   }
+  },
+  {
+   "name": "Upstox FNO Scanner",
+   "status": "COMPLETED",
+   "detailed": true,
+   "summary": "A Futures and Options scanning project that organizes derivatives-market information through a dedicated software tool.",
+   "category": "Financial Technology / Derivatives Market Tools",
+   "slug": "upstox-fno-scanner",
+   "sections": {
+    "intro": [
+     "Upstox FNO Scanner is a financial technology project associated with scanning workflows for the Futures and Options (F&O) market.",
+     "The project represents an effort to organize derivatives-market information through a dedicated software tool."
+    ],
+    "purpose": "To explore how software can make F&O-related market monitoring and information review more organized.",
+    "focus": [
+     "Futures and Options market scanning",
+     "Structured market-information review",
+     "Derivatives-market monitoring",
+     "Software-based scanning workflows",
+     "Financial technology development"
+    ],
+    "future": [
+     "Configurable scanning conditions",
+     "Better result visualization",
+     "Additional market-data support",
+     "Improved workflow controls"
+    ],
+    "disclaimer": "Market scanners do not guarantee trading profits or predict future market movements. This project is presented as a software development project, not as a guaranteed trading strategy.",
+    "techdoc": "Actual API usage, authentication, instruments, data sources, indicators, scanning conditions and refresh frequency are documented only after they have been verified in the project source code."
+   },
+   "hi": {
+    "summary": "फ़्यूचर्स और ऑप्शन्स स्कैनिंग प्रोजेक्ट, जो डेरिवेटिव्स बाज़ार जानकारी को व्यवस्थित करता है। निवेश सलाह नहीं।",
+    "category": "फ़ाइनेंशियल टेक्नोलॉजी / डेरिवेटिव्स मार्केट टूल्स",
+    "intro": [
+     "Upstox FNO Scanner एक फ़ाइनेंशियल टेक्नोलॉजी प्रोजेक्ट है, जो फ़्यूचर्स और ऑप्शन्स (F&O) बाज़ार के स्कैनिंग कार्यप्रवाहों से जुड़ा है।",
+     "यह समर्पित सॉफ़्टवेयर टूल के ज़रिए डेरिवेटिव्स बाज़ार जानकारी को व्यवस्थित करने का प्रयास है।"
+    ],
+    "purpose": "यह खोजना कि सॉफ़्टवेयर F&O संबंधित बाज़ार-निगरानी और जानकारी की समीक्षा को कैसे अधिक व्यवस्थित बना सकता है।",
+    "focus": [
+     "फ़्यूचर्स और ऑप्शन्स बाज़ार स्कैनिंग",
+     "संरचित बाज़ार-जानकारी समीक्षा",
+     "डेरिवेटिव्स बाज़ार निगरानी",
+     "सॉफ़्टवेयर-आधारित स्कैनिंग कार्यप्रवाह",
+     "फ़ाइनेंशियल टेक्नोलॉजी विकास"
+    ],
+    "future": [
+     "कॉन्फ़िगर किए जा सकने वाले स्कैनिंग शर्तें",
+     "बेहतर परिणाम-विज़ुअलाइज़ेशन",
+     "अतिरिक्त मार्केट-डेटा समर्थन",
+     "बेहतर कार्यप्रवाह नियंत्रण"
+    ],
+    "disclaimer": "मार्केट स्कैनर ट्रेडिंग मुनाफ़े की गारंटी नहीं देते और भविष्य की बाज़ार-गतिविधि का पूर्वानुमान नहीं लगाते। यह प्रोजेक्ट एक सॉफ़्टवेयर डेवलपमेंट प्रोजेक्ट है, गारंटीड ट्रेडिंग रणनीति नहीं।",
+    "techdoc": "वास्तविक API उपयोग, प्रमाणीकरण, इंस्ट्रूमेंट, डेटा स्रोत, संकेतक, स्कैनिंग शर्तें और रिफ़्रेश आवृत्ति तभी दर्ज की जाती हैं जब वे प्रोजेक्ट सोर्स कोड में सत्यापित हो चुकी हों।"
+   }
+  },
+  {
+   "name": "Binance CryptoBox",
+   "status": "COMPLETED",
+   "detailed": true,
+   "summary": "A Python project for structured handling and tracking of cryptocurrency-related code information.",
+   "category": "Cryptocurrency / Python Development / Automation",
+   "slug": "binance-cryptobox",
+   "sections": {
+    "intro": [
+     "Binance CryptoBox is a cryptocurrency-related software project associated with Binance-oriented code and data handling workflows.",
+     "Available implementation evidence indicates work involving code normalization, local database storage, status tracking and security-related checks."
+    ],
+    "purpose": "The project explores structured handling and tracking of cryptocurrency-related code information.",
+    "impl": [
+     "Python-based implementation",
+     "SQLite database usage",
+     "Code normalization",
+     "Hashed or scrambled code storage",
+     "Status tracking",
+     "Reading code information from a local text file",
+     "Detection of certain security-challenge markers"
+    ],
+    "future": [
+     "Stronger data validation",
+     "Clearer status reporting",
+     "Better error handling",
+     "More comprehensive security documentation"
+    ],
+    "disclaimer": "This project is not a way to bypass Binance security, defeat authentication or access accounts without authorization. No private credentials, API keys, recovery codes or personal account information are ever published.",
+    "techdoc": "The exact relationship between the available code artifact and the Binance CryptoBox project should be confirmed before publishing every implementation detail as a definitive project feature."
+   },
+   "hi": {
+    "summary": "क्रिप्टोकरेंसी-संबंधित कोड जानकारी के संरचित हैंडलिंग और ट्रैकिंग का Python प्रोजेक्ट। Binance से कोई संबंध नहीं।",
+    "category": "क्रिप्टोकरेंसी / Python डेवलपमेंट / ऑटोमेशन",
+    "intro": [
+     "Binance CryptoBox एक क्रिप्टोकरेंसी-संबंधित सॉफ़्टवेयर प्रोजेक्ट है, जो Binance-केंद्रित कोड और डेटा हैंडलिंग कार्यप्रवाहों से जुड़ा है।",
+     "उपलब्ध कार्यान्वयन प्रमाण के अनुसार इसमें कोड नॉर्मलाइज़ेशन, लोकल डेटाबेस स्टोरेज, स्टेटस ट्रैकिंग और सुरक्षा-संबंधी जाँच शामिल हैं।"
+    ],
+    "purpose": "यह प्रोजेक्ट क्रिप्टोकरेंसी-संबंधित कोड जानकारी के संरचित हैंडलिंग और ट्रैकिंग को खोजता है।",
+    "impl": [
+     "Python-आधारित कार्यान्वयन",
+     "SQLite डेटाबेस उपयोग",
+     "कोड नॉर्मलाइज़ेशन",
+     "हैश्ड या स्क्रैम्बल कोड स्टोरेज",
+     "स्टेटस ट्रैकिंग",
+     "लोकल टेक्स्ट फ़ाइल से कोड जानकारी पढ़ना",
+     "कुछ सुरक्षा-चुनौती मार्करों का पता लगाना"
+    ],
+    "future": [
+     "मज़बूत डेटा वैलिडेशन",
+     "स्पष्ट स्टेटस रिपोर्टिंग",
+     "बेहतर एरर हैंडलिंग",
+     "अधिक व्यापक सुरक्षा दस्तावेज़ीकरण"
+    ],
+    "disclaimer": "यह प्रोजेक्ट Binance की सुरक्षा तोड़ने, प्रमाणीकरण को विफल करने या बिना अनुमति खातों तक पहुँचने का तरीका नहीं है। कोई निजी क्रेडेंशियल, API कुंजी, रिकवरी कोड या व्यक्तिगत खाता जानकारी कभी प्रकाशित नहीं की जाती।",
+    "techdoc": "उपलब्ध कोड आर्टिफ़ैक्ट और Binance CryptoBox प्रोजेक्ट के बीच सटीक संबंध यह पुष्टि करने के बाद ही तय माना जाना चाहिए कि हर कार्यान्वयन विवरण निश्चित प्रोजेक्ट फ़ीचर के रूप में प्रकाशित हो।"
+   }
+  },
+  {
+   "name": "ELVIA AI",
+   "status": "COMPLETED",
+   "detailed": true,
+   "summary": "An AI-oriented software project exploring practical, human-focused applications of artificial intelligence.",
+   "category": "Artificial Intelligence / Software Innovation",
+   "slug": "elvia-ai",
+   "sections": {
+    "intro": [
+     "ELVIA AI is an artificial-intelligence-oriented software project developed as part of Sahitya's exploration of intelligent digital technologies.",
+     "The project represents an effort to create an AI-focused software experience and explore practical applications of artificial intelligence."
+    ],
+    "purpose": "To explore how AI-based software can make digital interactions and technology-assisted tasks more useful and accessible.",
+    "focus": [
+     "Artificial intelligence",
+     "Intelligent software experiences",
+     "AI-oriented digital innovation",
+     "Practical technology exploration",
+     "Human-focused software design"
+    ],
+    "future": [
+     "Improved capabilities",
+     "Better user interaction",
+     "Expanded use cases",
+     "Additional AI integrations"
+    ],
+    "techdoc": "The AI model, capabilities, integrations, interface and supported tasks are documented from the project implementation. Chatbot, voice-assistant, image-generation and autonomous-agent functionality are not claimed without evidence."
+   },
+   "hi": {
+    "summary": "व्यावहारिक, मानव-केंद्रित AI अनुप्रयोगों की खोज करने वाला AI-केंद्रित सॉफ़्टवेयर प्रोजेक्ट।",
+    "category": "आर्टिफ़िशियल इंटेलिजेंस / सॉफ़्टवेयर इनोवेशन",
+    "intro": [
+     "ELVIA AI एक आर्टिफ़िशियल इंटेलिजेंस-केंद्रित सॉफ़्टवेयर प्रोजेक्ट है, जो साहित्य (Sahitya) की बुद्धिमान डिजिटल टेक्नोलॉजी की खोज के हिस्से के रूप में विकसित किया गया है।",
+     "यह AI-केंद्रित सॉफ़्टवेयर अनुभव बनाने और आर्टिफ़िशियल इंटेलिजेंस के व्यावहारिक अनुप्रयोगों की खोज करने का प्रयास है।"
+    ],
+    "purpose": "यह खोजना कि AI-आधारित सॉफ़्टवेयर डिजिटल इंटरैक्शन और टेक्नोलॉजी-सहायता वाले काम को कितना उपयोगी और सुलभ बना सकता है।",
+    "focus": [
+     "आर्टिफ़िशियल इंटेलिजेंस",
+     "बुद्धिमान सॉफ़्टवेयर अनुभव",
+     "AI-केंद्रित डिजिटल नवाचार",
+     "व्यावहारिक टेक्नोलॉजी खोज",
+     "मानव-केंद्रित सॉफ़्टवेयर डिज़ाइन"
+    ],
+    "future": [
+     "बेहतर क्षमताएँ",
+     "बेहतर उपयोगकर्ता इंटरैक्शन",
+     "विस्तृत उपयोग-मामले",
+     "अतिरिक्त AI एकीकरण"
+    ],
+    "techdoc": "AI मॉडल, क्षमताएँ, एकीकरण, इंटरफ़ेस और समर्थित कार्य प्रोजेक्ट कार्यान्वयन से दर्ज किए जाते हैं। बिना प्रमाण के चैटबॉट, वॉइस असिस्टेंट, इमेज जनरेशन या स्वायत्त-एजेंट कार्यक्षमता दावा नहीं की जाती।"
+   }
+  },
+  {
+   "name": "Advanced All Type Calculator",
+   "status": "COMPLETED",
+   "detailed": true,
+   "summary": "A calculator project that brings many calculation needs into one organized digital experience.",
+   "category": "Software Development / Productivity Tool",
+   "slug": "advanced-all-type-calculator",
+   "sections": {
+    "intro": [
+     "Advanced All Type Calculator is a calculator-focused software project intended to bring different calculation needs into one organized digital experience.",
+     "The concept emphasizes convenience, accessibility and reducing the need to switch between separate calculation tools."
+    ],
+    "purpose": "To create a unified calculation experience that can make everyday and specialized calculations easier to access.",
+    "focus": [
+     "Multiple calculation needs in one place",
+     "Convenient calculation workflows",
+     "Organized user experience",
+     "Reducing dependence on separate calculator tools",
+     "Practical digital productivity"
+    ],
+    "future": [
+     "Additional calculation categories",
+     "Better input validation",
+     "Calculation history",
+     "More advanced result presentation"
+    ],
+    "techdoc": "Specific scientific, financial, engineering, GST, EMI, percentage or unit-conversion functions are not claimed unless they are verified in the actual application. The supported calculation types will be listed after review."
+   },
+   "hi": {
+    "summary": "कई गणना-आवश्यकताओं को एक व्यवस्थित डिजिटल अनुभव में लाने वाला कैलकुलेटर प्रोजेक्ट।",
+    "category": "सॉफ़्टवेयर डेवलपमेंट / प्रोडक्टिविटी टूल",
+    "intro": [
+     "Advanced All Type Calculator एक कैलकुलेटर-केंद्रित सॉफ़्टवेयर प्रोजेक्ट है, जो अलग-अलग गणना-आवश्यकताओं को एक व्यवस्थित डिजिटल अनुभव में लाने के लिए बनाया गया है।",
+     "यह अवधारणा सुविधा, सुलभता और अलग-अलग कैलकुलेटर टूल्स के बीच बार-बार स्विच करने की ज़रूरत को कम करने पर ज़ोर देती है।"
+    ],
+    "purpose": "एक एकीकृत गणना-अनुभव बनाना, जिससे रोज़मर्रा की और विशेष गणनाएँ आसानी से उपलब्ध हों।",
+    "focus": [
+     "कई गणना-आवश्यकताएँ एक ही जगह",
+     "सुविधाजनक गणना कार्यप्रवाह",
+     "व्यवस्थित उपयोगकर्ता अनुभव",
+     "अलग-अलग कैलकुलेटर टूल्स पर निर्भरता में कमी",
+     "व्यावहारिक डिजिटल उत्पादकता"
+    ],
+    "future": [
+     "अतिरिक्त गणना-श्रेणियाँ",
+     "बेहतर इनपुट वैलिडेशन",
+     "गणना इतिहास",
+     "अधिक उन्नत परिणाम-प्रस्तुति"
+    ],
+    "techdoc": "विशिष्ट साइंटिफ़िक, फ़ाइनेंशियल, इंजीनियरिंग, GST, EMI, प्रतिशत या यूनिट-रूपांतरण फ़ंक्शन तभी दावा किए जाते हैं जब वे वास्तविक एप्लिकेशन में सत्यापित हों। समर्थित गणना-प्रकार समीक्षा के बाद सूचीबद्ध किए जाएँगे।"
+   }
+  },
+  {
+   "name": "BharatCoin",
+   "status": "IN PROGRESS",
+   "detailed": true,
+   "summary": "An independent blockchain with its own native coin, written in C++20. Still in development and not launched.",
+   "sections": {
+    "intro": "BharatCoin (project identifier BHARATCOIN_CHAIN_V2) aims to be an independent blockchain with its own native coin. It is not a token on Ethereum, BNB Chain, Solana or any other chain. It is in development and has not launched.",
+    "how": "Developed in C++20 and verified in numbered test batches covering concurrency, locking, crash recovery and stress testing.",
+    "internals": "Implemented components: blockchain, ledger, transaction, wallet and transaction processor; network, peer and protocol components. Blocks are hashed with SHA-256 over index, timestamp, data, previous hash and nonce. The difficulty target currently requires three leading zeroes. Saving uses an atomic temporary-file process with a sidecar lock file (exclusive lock to save, shared lock to load). The current network implementation is limited to localhost (loopback).",
+    "features": [
+     "SHA-256 block hashing",
+     "Three-leading-zero difficulty target",
+     "Atomic save with sidecar lock file",
+     "Blockchain, ledger, wallet and transaction processor components",
+     "Network, peer and protocol components (localhost only)"
+    ],
+    "tech": [
+     "C++20",
+     "SHA-256",
+     "OpenSSL (per development environment)",
+     "CMake (per development environment)"
+    ],
+    "contribution": "Designed, built and tested by Sahitya.",
+    "challenges": "Concurrency, file locking, crash recovery and stress testing. Passing tests shows the code behaves as tested. It is not a claim of financial security.",
+    "testing": "Previously reported development results: core runtime 26/26 PASS, network runtime 15/15 PASS, ThreadSanitizer 11/11 PASS, ASan/UBSan suites PASS, latest milestone Batch 167 PASS. Batch 156 had previously reported a failure; later batches passed. These are reported development verification results. They are not proof of production readiness or financial security.",
+    "limitations": "In progress and not launched. No public mainnet, no public peer-to-peer network (networking is localhost/loopback only), no production-ready mining or consensus, and no independent security audit.",
+    "objective": "Build an independent blockchain with its own native coin.",
+    "future_title": "Future roadmap",
+    "future": [
+     "Further blockchain architecture development",
+     "Stronger transaction and wallet implementation",
+     "Consensus and mining development",
+     "Secure peer-to-peer networking",
+     "Independent security review",
+     "Test network and eventual public network preparation"
+    ],
+    "planned": "Aim: an independent blockchain with its own native coin. This is a goal, not a delivered feature."
+   },
+   "category": "Blockchain",
+   "slug": "bharatcoin",
+   "flow": [
+    "Index + timestamp + data + previous hash + nonce",
+    "SHA-256 hash",
+    "Difficulty: three leading zeroes",
+    "Atomic save with lock file"
+   ],
+   "hi": {
+    "summary": "C++20 में लिखा, अपने मूल कॉइन वाला स्वतंत्र ब्लॉकचेन। अभी विकास में है और लॉन्च नहीं हुआ।",
+    "category": "ब्लॉकचेन",
+    "intro": "BharatCoin (प्रोजेक्ट पहचान BHARATCOIN_CHAIN_V2) का लक्ष्य अपने मूल कॉइन वाला स्वतंत्र ब्लॉकचेन बनना है। यह Ethereum, BNB Chain, Solana या किसी अन्य चेन पर बना टोकन नहीं है। यह विकास में है और लॉन्च नहीं हुआ है।",
+    "objective": "अपने मूल कॉइन वाला स्वतंत्र ब्लॉकचेन बनाना।",
+    "internals": "लागू घटक: ब्लॉकचेन, लेजर, ट्रांज़ैक्शन, वॉलेट और ट्रांज़ैक्शन प्रोसेसर; नेटवर्क, पीयर और प्रोटोकॉल घटक। ब्लॉक इंडेक्स, टाइमस्टैम्प, डेटा, पिछले हैश और नॉन्स पर SHA-256 से हैश होते हैं। कठिनाई-लक्ष्य अभी तीन शुरुआती शून्य है। सेविंग में अस्थायी फ़ाइल वाली एटॉमिक प्रक्रिया और साइडकार लॉक फ़ाइल है (सेव के लिए एक्सक्लूसिव, लोड के लिए शेयर्ड लॉक)। मौजूदा नेटवर्क केवल लोकलहोस्ट (लूपबैक) तक सीमित है।",
+    "features": [
+     "SHA-256 ब्लॉक हैशिंग",
+     "तीन शुरुआती शून्य का कठिनाई-लक्ष्य",
+     "लॉक फ़ाइल के साथ एटॉमिक सेव",
+     "ब्लॉकचेन, लेजर, वॉलेट और ट्रांज़ैक्शन प्रोसेसर घटक",
+     "नेटवर्क, पीयर और प्रोटोकॉल घटक (केवल लोकलहोस्ट)"
+    ],
+    "tech": [
+     "C++20",
+     "SHA-256",
+     "OpenSSL (विकास परिवेश के अनुसार)",
+     "CMake (विकास परिवेश के अनुसार)"
+    ],
+    "how": "C++20 में विकसित और क्रमांकित टेस्ट बैच में परखा गया, जिनमें कंकरेंसी, लॉकिंग, क्रैश-रिकवरी और स्ट्रेस टेस्टिंग शामिल हैं।",
+    "contribution": "साहित्य द्वारा डिज़ाइन, निर्मित और परीक्षित।",
+    "challenges": "कंकरेंसी, फ़ाइल लॉकिंग, क्रैश रिकवरी और स्ट्रेस टेस्टिंग। टेस्ट पास होना बताता है कि कोड परीक्षण के अनुसार चलता है; यह वित्तीय सुरक्षा का दावा नहीं है।",
+    "testing": "पहले रिपोर्ट किए गए विकास परिणाम: कोर रनटाइम 26/26 PASS, नेटवर्क रनटाइम 15/15 PASS, ThreadSanitizer 11/11 PASS, ASan/UBSan सुइट PASS, नवीनतम पड़ाव Batch 167 PASS। Batch 156 में पहले एक विफलता रिपोर्ट हुई थी; बाद के बैच पास हुए। ये रिपोर्ट किए गए विकास-सत्यापन परिणाम हैं, प्रोडक्शन-तत्परता या वित्तीय सुरक्षा का प्रमाण नहीं।",
+    "limitations": "विकास में है, लॉन्च नहीं हुआ। कोई सार्वजनिक मेननेट नहीं, कोई सार्वजनिक पीयर-टू-पीयर नेटवर्क नहीं (नेटवर्किंग केवल लोकलहोस्ट/लूपबैक है), प्रोडक्शन-तैयार माइनिंग या कंसेंसस नहीं, और कोई स्वतंत्र सुरक्षा ऑडिट नहीं।",
+    "planned": "लक्ष्य: अपने मूल कॉइन वाला स्वतंत्र ब्लॉकचेन। यह लक्ष्य है, उपलब्ध फ़ीचर नहीं।",
+    "future_title": "भविष्य की रूपरेखा",
+    "future": [
+     "ब्लॉकचेन आर्किटेक्चर का और विकास",
+     "मज़बूत ट्रांज़ैक्शन और वॉलेट कार्यान्वयन",
+     "कंसेंसस और माइनिंग विकास",
+     "सुरक्षित पीयर-टू-पीयर नेटवर्किंग",
+     "स्वतंत्र सुरक्षा समीक्षा",
+     "टेस्ट नेटवर्क और अंततः सार्वजनिक नेटवर्क की तैयारी"
+    ],
+    "flow": [
+     "इंडेक्स + टाइमस्टैम्प + डेटा + पिछला हैश + नॉन्स",
+     "SHA-256 हैश",
+     "कठिनाई: तीन शुरुआती शून्य",
+     "लॉक फ़ाइल के साथ एटॉमिक सेव"
+    ]
+   }
+  }
+ ]
+}
