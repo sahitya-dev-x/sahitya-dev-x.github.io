@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sahitya-dev-x.github.io/sitemap.xml
